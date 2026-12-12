@@ -1,0 +1,951 @@
+{
+  "roles": {
+    "thief": {
+      "name": "THE THIEF",
+      "person": "Daniel Cross",
+      "tag": "A past that refuses to stay buried",
+      "intro": "You are Daniel Cross. The city knows your name, but the case file tells only half your story. A missing businessman, a disputed envelope and a witness who insists you were there put you at the centre of the mystery.",
+      "goal": "Separate what you know from what the city assumes."
+    },
+    "policeman": {
+      "name": "THE POLICEMAN",
+      "person": "Inspector Marcus Reed",
+      "tag": "The investigation is watching you too",
+      "intro": "You are Inspector Marcus Reed. You have been assigned the disappearance of Alexander Cole. The evidence keeps changing, and someone inside the system may know more than they admit.",
+      "goal": "Build a reliable case without letting suspicion replace proof."
+    },
+    "lawyer": {
+      "name": "THE LAWYER",
+      "person": "Victoria Hayes",
+      "tag": "The truth is rarely simple in court",
+      "intro": "You are Victoria Hayes, a defence lawyer hired after a mysterious disappearance. Your client has given you a story, but the documents do not all agree. Every decision could change the case.",
+      "goal": "Protect due process while testing every claim."
+    }
+  },
+  "questions": [
+    {
+      "n": 1,
+      "beat": "The museum's night guard reports a missing keycard.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 2,
+      "beat": "A witness changes the colour of the car they saw.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 3,
+      "beat": "A sealed envelope arrives at the station with no return address.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 4,
+      "beat": "The missing businessman's assistant asks for protection.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 5,
+      "beat": "A street camera shows a figure entering, but not leaving.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 6,
+      "beat": "A newspaper editor claims someone paid to bury the story.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 7,
+      "beat": "A second statement contradicts the first witness.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 8,
+      "beat": "A phone is found switched off in an abandoned office.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 9,
+      "beat": "The prosecutor requests the original evidence log.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 10,
+      "beat": "A neighbour remembers hearing an argument, but gives no names.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 11,
+      "beat": "A fingerprint report arrives with one unexpected match.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 12,
+      "beat": "A clerk says the case file was accessed after midnight.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 13,
+      "beat": "A taxi driver recognises a face in the news.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 14,
+      "beat": "A photograph has a date that does not match the official timeline.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 15,
+      "beat": "A bank manager refuses to discuss a private account.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 16,
+      "beat": "A junior officer admits one page is missing from the report.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 17,
+      "beat": "A caller offers information but refuses to meet in person.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 18,
+      "beat": "A courtroom clerk discovers the hearing date was changed.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 19,
+      "beat": "A witness asks whether their identity can be protected.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 20,
+      "beat": "A building manager says the service lift was out of order.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 21,
+      "beat": "A second envelope contains a receipt from another city.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 22,
+      "beat": "A suspect's alibi depends on a clock that runs late.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 23,
+      "beat": "A journalist says the story is bigger than one disappearance.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 24,
+      "beat": "A medical record is mentioned but has not been authenticated.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 25,
+      "beat": "A key witness suddenly withdraws their statement.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 26,
+      "beat": "The defence receives a document with an unfamiliar signature.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 27,
+      "beat": "A detective notices two reports use identical wording.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 28,
+      "beat": "A shopkeeper remembers a heated conversation near closing time.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 29,
+      "beat": "A public statement leaves out one important detail.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 30,
+      "beat": "A court order arrives with an unclear attachment.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 31,
+      "beat": "A witness says they were mistaken about the date.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 32,
+      "beat": "A recording is submitted without its original source.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 33,
+      "beat": "A clerk notices a page number missing from the bundle.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 34,
+      "beat": "A caller knows a detail that was never made public.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 35,
+      "beat": "A second person claims ownership of the same briefcase.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 36,
+      "beat": "A financial record appears to have been mislabelled.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 37,
+      "beat": "A witness refuses to identify someone from a photograph.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 38,
+      "beat": "The station receives an anonymous tip about the old warehouse.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 39,
+      "beat": "A lawyer asks for time to review newly disclosed material.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 40,
+      "beat": "A suspect asks why their statement was not recorded in full.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 41,
+      "beat": "A report contains a time that conflicts with the transport log.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 42,
+      "beat": "A camera operator says the system clock was inaccurate.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 43,
+      "beat": "A sealed exhibit is listed under the wrong reference number.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 44,
+      "beat": "A witness recalls a distinctive phrase from the night.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 45,
+      "beat": "A colleague warns that the case is becoming political.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 46,
+      "beat": "A court hearing is interrupted by a surprise witness.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 47,
+      "beat": "A second version of the contract appears.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 48,
+      "beat": "A visitor book contains a name written in different ink.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 49,
+      "beat": "A delivery record places a package at the wrong address.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 50,
+      "beat": "A witness says the person they saw was wearing a different coat.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 51,
+      "beat": "A missing page turns up inside an unrelated folder.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 52,
+      "beat": "A public official requests a private briefing.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 53,
+      "beat": "A phone message is real, but its sender is uncertain.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 54,
+      "beat": "A photograph shows an object that no one mentioned before.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 55,
+      "beat": "A witness remembers a meeting in a place they first denied visiting.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 56,
+      "beat": "A report is challenged because its source is unclear.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 57,
+      "beat": "A sealed statement is opened in court.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 58,
+      "beat": "A former employee offers a timeline of the businessman's final week.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 59,
+      "beat": "A clerk says the original document was replaced by a copy.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 60,
+      "beat": "A second vehicle appears in a newly recovered image.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 61,
+      "beat": "A witness identifies a voice but cannot identify the speaker.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 62,
+      "beat": "A date on a receipt narrows the possible timeline.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 63,
+      "beat": "A new statement puts two suspects in the same room.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 64,
+      "beat": "The judge asks why a key document was not disclosed earlier.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 65,
+      "beat": "A witness admits they left out a detail to avoid embarrassment.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 66,
+      "beat": "A handwritten note contains a name already crossed out.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 67,
+      "beat": "A second expert disagrees with the first report.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 68,
+      "beat": "A final interview reveals that two accounts were coordinated.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 69,
+      "beat": "The missing businessman's signature is compared with the new document.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 70,
+      "beat": "A sealed file is opened before the final hearing.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 71,
+      "beat": "The final witness asks to correct their earlier statement.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 72,
+      "beat": "The court requests a clear explanation of the timeline.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 73,
+      "beat": "A last-minute message changes the meaning of an earlier clue.",
+      "prompt": "What is your next move?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 74,
+      "beat": "The three central accounts are placed side by side.",
+      "prompt": "Which decision best protects your position?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 75,
+      "beat": "The city waits for the final hearing to begin.",
+      "prompt": "How do you handle this new information?",
+      "options": [
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately",
+        "Ignore it and move on"
+      ],
+      "correct": 0,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 76,
+      "beat": "The final evidence is presented to the court.",
+      "prompt": "What should happen before the case moves forward?",
+      "options": [
+        "Ignore it and move on",
+        "Verify the source and preserve the record",
+        "Act on the rumour immediately"
+      ],
+      "correct": 1,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    },
+    {
+      "n": 77,
+      "beat": "The last question is put to you: what does the evidence prove?",
+      "prompt": "What is your next move?",
+      "options": [
+        "Act on the rumour immediately",
+        "Ignore it and move on",
+        "Verify the source and preserve the record"
+      ],
+      "correct": 2,
+      "explain": "A sound decision checks the source, keeps the record intact and avoids treating an assumption as proof."
+    }
+  ]
+}
