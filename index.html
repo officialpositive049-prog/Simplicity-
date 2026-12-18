@@ -1,49 +1,217 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090b10">
-<title>Crime City — Every Decision Has a Consequence</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simplicity – Learn forex step by step</title>
+<meta name="claude:search" content="Simplicity is a mobile-friendly forex education site. It opens with a welcome screen, then offers a Trend Following lesson (4H, 1H, 15M) with a progress checklist, a note on copy trading, and a contact page with Telegram. Dark chart-paper look with teal accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#080a0f;--panel:#11151e;--muted:#9aa3b2;--text:#f4f5f7;--red:#e3293d;--blue:#3289ff;--gold:#e9ad36;--line:#293140}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#202638 0,#090b10 48%,#050609 100%);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
-button{font:inherit;cursor:pointer}.wrap{width:min(1120px,92vw);margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid #ffffff16}.brand{font-weight:1000;letter-spacing:.13em;font-size:clamp(20px,4vw,30px)}.brand span{color:var(--red)}.tag{font-size:11px;letter-spacing:.18em;color:#aeb6c4;text-transform:uppercase}
-.hero{padding:52px 0 30px;text-align:center}.eyebrow{color:var(--red);letter-spacing:.25em;font-size:12px;font-weight:900}.hero h1{font-size:clamp(38px,8vw,78px);line-height:.98;margin:12px 0;text-transform:uppercase;letter-spacing:-.05em}.hero h1 em{font-style:normal;color:var(--red)}.hero p{color:#c3c9d2;max-width:650px;margin:14px auto}.role-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px 0 52px}.role{background:#0d1119;border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative;transition:.2s;box-shadow:0 18px 45px #0008}.role:hover{transform:translateY(-5px);border-color:#697386}.role img{width:100%;height:265px;object-fit:cover;object-position:center 25%;display:block;filter:saturate(.85)}.role-body{padding:18px}.role h2{margin:0;font-size:25px;letter-spacing:.04em}.role p{color:#b8c0cc;min-height:52px;margin:8px 0 16px;font-size:14px}.role button,.primary,.secondary{border:0;border-radius:9px;padding:13px 17px;font-weight:900;letter-spacing:.04em;text-transform:uppercase}.role button{width:100%;background:var(--accent);color:#080a0f}.role.thief{--accent:var(--red)}.role.police{--accent:var(--blue)}.role.lawyer{--accent:var(--gold)}.note{border-top:1px solid #ffffff18;padding:16px 0 30px;color:#929baa;text-align:center;font-size:12px;letter-spacing:.12em}
-.screen{display:none;padding:30px 0 55px}.screen.active{display:block}.panel{background:linear-gradient(145deg,#151b26,#0c1017);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,4vw,32px);box-shadow:0 25px 70px #0008}.panel h2{font-size:clamp(25px,5vw,42px);line-height:1.08;margin:8px 0 12px}.muted{color:var(--muted)}.accent{color:var(--role)}.story-layout{display:grid;grid-template-columns:270px 1fr;gap:22px}.portrait{width:100%;height:310px;object-fit:cover;border-radius:12px;border:1px solid #ffffff20}.role-label{font-size:12px;letter-spacing:.2em;font-weight:900;color:var(--role)}.progress-row{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#b7bfcc;font-size:13px;margin-bottom:10px}.bar{height:8px;background:#252c39;border-radius:20px;overflow:hidden;margin-bottom:24px}.bar>i{display:block;height:100%;background:var(--role);width:0;transition:width .25s}.lives{color:#ff6674;font-weight:900;letter-spacing:.1em}.scene{border-left:3px solid var(--role);padding:14px 17px;background:#ffffff06;border-radius:0 10px 10px 0;margin:18px 0}.question{font-size:20px;font-weight:800;margin:22px 0 14px}.answers{display:grid;gap:10px}.answer{padding:15px;text-align:left;color:#e9edf3;background:#171e2a;border:1px solid #303b4c;border-radius:10px;transition:.15s}.answer:hover{border-color:var(--role);background:#202a39}.answer:disabled{opacity:.65;cursor:default}.feedback{display:none;padding:13px;border-radius:9px;margin-top:14px;background:#15251e;color:#b8f1ce}.feedback.bad{background:#2b171b;color:#ffc0c6}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.primary{background:var(--role);color:#080a0f}.secondary{background:#252d3b;color:#f3f5f8}.ending{text-align:center;padding:50px 20px}.ending h2{font-size:clamp(36px,8vw,68px);margin:10px}.ending .stamp{font-size:12px;letter-spacing:.25em;color:var(--role);font-weight:900}.small{font-size:12px;color:#929baa}.case-image{width:100%;max-height:230px;object-fit:cover;border-radius:12px;opacity:.85;margin:10px 0 16px}
-@media(max-width:760px){.role-grid{grid-template-columns:1fr;max-width:480px;margin:auto}.role{display:grid;grid-template-columns:120px 1fr}.role img{height:100%;min-height:210px}.role-body{padding:14px}.role h2{font-size:20px}.role p{min-height:0}.story-layout{grid-template-columns:1fr}.portrait{height:220px;object-position:center 22%}.hero{padding-top:35px}}
-</style></head>
+:root{--bg:#f3f6f8;--surface:#fff;--ink:#0c1a24;--muted:#52646f;--line:#d4dde3;--accent:#0b8f78;--accent-ink:#fff;--warn:#8a5a00;--warnbg:#fff3d6;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08121b;--surface:#0f1d29;--ink:#e8f1f5;--muted:#93a8b4;--line:#1f3342;--accent:#2fd4b0;--accent-ink:#04231c;--warn:#f1c470;--warnbg:#2a2210;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#08121b;--surface:#0f1d29;--ink:#e8f1f5;--muted:#93a8b4;--line:#1f3342;--accent:#2fd4b0;--accent-ink:#04231c;--warn:#f1c470;--warnbg:#2a2210;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;min-height:100vh}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+main{max-width:680px;margin:0 auto;padding:24px 20px 110px}
+.view{display:none}.view.on{display:block}
+#welcome.on{display:flex;flex-direction:column;justify-content:center;min-height:calc(100vh - 48px)}
+#welcome h1{font-size:clamp(46px,14vw,84px);font-weight:800}
+#welcome .sub{font-size:19px;color:var(--muted)}
+.chart{width:100%;max-width:420px;height:auto;margin:0 0 28px;color:var(--accent)}
+.chart .wick{stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.chart .up{fill:currentColor}.chart .dn{fill:var(--bg);stroke:currentColor;stroke-width:2}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font:700 17px "DM Sans",sans-serif;border:0;border-radius:12px;padding:15px 26px;text-decoration:none;cursor:pointer;min-height:48px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible,.tab:focus-visible,.card:focus-visible,.step:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 14px;text-decoration:none;color:inherit}
+.card h3{font-size:22px;margin-bottom:.3em}.card p{color:var(--muted);margin:0}
+.card.off{opacity:.6}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--line);color:var(--muted);margin-bottom:8px}
+.tag.ok{background:var(--accent);color:var(--accent-ink)}
+h2{font-size:34px}
+.notice{background:var(--warnbg);color:var(--warn);border-radius:12px;padding:14px 16px;font-size:15px;margin:22px 0}
+.rule{border-left:4px solid var(--accent);padding:4px 0 4px 16px;margin:0 0 20px}
+.rule b{display:block;font-size:19px}
+.step{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 12px;cursor:pointer;width:100%;text-align:left;font:inherit;color:inherit}
+.step input{margin-top:5px;width:22px;height:22px;accent-color:var(--accent);flex:none}
+.step span{display:block}.step small{color:var(--muted);font-size:15px}
+fieldset{border:0;padding:0;margin:0 0 18px}legend{font-weight:700;margin-bottom:10px}
+.opt{display:flex;align-items:center;gap:12px;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 10px;cursor:pointer;font-weight:700;font-size:19px}
+.opt:has(input:checked){border-color:var(--accent)}.opt input{width:22px;height:22px;accent-color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:0 0 22px}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.back{background:none;border:0;color:var(--muted);font:500 16px "DM Sans",sans-serif;padding:8px 0;margin-bottom:10px;cursor:pointer}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);display:none;justify-content:space-around;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));z-index:5}
+nav.on{display:flex}
+.tab{flex:1;text-align:center;padding:12px 6px;border-radius:10px;font-weight:500;font-size:16px;text-decoration:none;color:var(--muted)}
+.tab[aria-current="page"]{color:var(--accent);font-weight:700}
+@media (prefers-reduced-motion:no-preference){.chart .c{animation:pop .5s both}.chart .c:nth-child(2){animation-delay:.1s}.chart .c:nth-child(3){animation-delay:.2s}.chart .c:nth-child(4){animation-delay:.3s}.chart .c:nth-child(5){animation-delay:.4s}@keyframes pop{from{opacity:0;transform:translateY(8px)}}}
+</style>
+</head>
 <body>
-<div class="wrap">
-<header class="top"><div class="brand">CRIME <span>CITY</span></div><div class="tag">A choice-driven mystery</div></header>
 <main>
-<section id="welcome" class="screen active">
-<div class="hero"><div class="eyebrow">IN CRIME CITY, EVERY DECISION HAS A CONSEQUENCE</div><h1>Choose <em>your role</em></h1><p>Three different paths. One dangerous mystery. Choose carefully — your identity and decisions will shape the case until the game ends.</p></div>
-<div class="role-grid">
-<article class="role thief"><img src="assets/thief.jpg" alt="Portrait of the thief"><div class="role-body"><h2>THE THIEF</h2><p>A skilled thief with a past. This time, the mystery may know more about you than you know about it.</p><button onclick="startGame('thief')">Choose this role →</button></div></article>
-<article class="role police"><img src="assets/policeman.jpg" alt="Portrait of the police inspector"><div class="role-body"><h2>THE POLICEMAN</h2><p>An inspector on a high-stakes case. The truth is hidden, and the clock is running out.</p><button onclick="startGame('policeman')">Choose this role →</button></div></article>
-<article class="role lawyer"><img src="assets/lawyer.jpg" alt="Portrait of the lawyer"><div class="role-body"><h2>THE LAWYER</h2><p>A defence lawyer with a powerful client. Your words can protect rights — or weaken a case.</p><button onclick="startGame('lawyer')">Choose this role →</button></div></article>
-</div><div class="note">WELCOME TO CRIME CITY · CASE 001: THE MISSING MILLION</div>
+
+<section id="welcome" class="view">
+  <svg class="chart" viewBox="0 0 220 110" role="img" aria-label="Candlestick chart trending upward">
+    <g class="c"><line class="wick" x1="20" y1="70" x2="20" y2="100"/><rect class="dn" x="12" y="76" width="16" height="16" rx="2"/></g>
+    <g class="c"><line class="wick" x1="62" y1="55" x2="62" y2="92"/><rect class="up" x="54" y="62" width="16" height="22" rx="2"/></g>
+    <g class="c"><line class="wick" x1="104" y1="48" x2="104" y2="80"/><rect class="dn" x="96" y="56" width="16" height="14" rx="2"/></g>
+    <g class="c"><line class="wick" x1="146" y1="26" x2="146" y2="66"/><rect class="up" x="138" y="32" width="16" height="26" rx="2"/></g>
+    <g class="c"><line class="wick" x1="188" y1="8" x2="188" y2="48"/><rect class="up" x="180" y="14" width="16" height="26" rx="2"/></g>
+  </svg>
+  <h1>Welcome to Simplicity</h1>
+  <p class="sub">Learn how forex price moves, one clear step at a time. No jargon dump, no pressure.</p>
+  <p><a class="btn" href="#home">Get started</a></p>
 </section>
-<section id="intro" class="screen"><div class="panel story-layout"><div><img id="introPortrait" class="portrait" alt="Your chosen character"></div><div><div class="role-label" id="introRole"></div><h2 id="introName"></h2><div class="tag" id="introTag"></div><p id="introText" class="muted"></p><div class="scene"><b>YOUR OBJECTIVE</b><p id="introGoal"></p></div><p class="small">You have 3 chances. Careless decisions cost a chance. Reach decision 82 to complete the case.</p><button class="primary" onclick="beginQuestions()">Enter the case →</button></div></div></section>
-<section id="game" class="screen"><div class="panel">
-<div class="progress-row"><span id="roleBadge" class="role-label"></span><span>DECISION <b id="qNum">1</b> / 82</span><span class="lives" id="lifeCount">♥ ♥ ♥</span></div><div class="bar"><i id="progress"></i></div>
-<div class="story-layout"><div><img id="gamePortrait" class="portrait" alt="Your character"><p class="small" id="charName"></p></div><div><div class="tag">CASE 001 · THE MISSING MILLION</div><h2 id="chapterTitle">A new clue</h2><img class="case-image" src="assets/crime-city.jpg" alt="Crime City at night"><div class="scene"><p id="beatText"></p></div><div class="question" id="prompt"></div><div class="answers" id="answers"></div><div class="feedback" id="feedback"></div><div class="actions"><button class="primary" id="continueBtn" style="display:none" onclick="nextQuestion()">Continue →</button><button class="secondary" onclick="quitGame()">Leave game</button></div></div></div>
-</div></section>
-<section id="ending" class="screen"><div class="panel ending"><div class="stamp" id="endingStamp">CASE CLOSED</div><h2 id="endingTitle"></h2><p id="endingText" class="muted"></p><p id="endingStats"></p><button class="primary" onclick="resetGame()">Start a new game</button><p class="small">Leaving this website also resets your progress. Your next visit starts at character selection.</p></div></section>
-</main></div>
-<script src="story.js"></script><script>
-let role=null, index=0, lives=3, score=0, answered=false;
-const $=id=>document.getElementById(id);
-const portraitMap={thief:"assets/thief.jpg",policeman:"assets/policeman.jpg",lawyer:"assets/lawyer.jpg"};
-const roleColors={thief:"#e3293d",policeman:"#3289ff",lawyer:"#e9ad36"};
-function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));$(id).classList.add('active');window.scrollTo(0,0)}
-function startGame(r){role=r;index=0;lives=3;score=0;const d=CRIME_STORY.roles[r];document.documentElement.style.setProperty('--role',roleColors[r]);$('introPortrait').src=portraitMap[r];$('introRole').textContent=d.name;$('introName').textContent=d.person;$('introTag').textContent=d.tag;$('introText').textContent=d.intro;$('introGoal').textContent=d.goal;show('intro')}
-function beginQuestions(){show('game');renderQuestion()}
-function renderQuestion(){answered=false;const q=CRIME_STORY.questions[index],d=CRIME_STORY.roles[role];$('roleBadge').textContent=d.name;$('qNum').textContent=index+1;$('progress').style.width=((index+1)/82*100)+'%';$('lifeCount').textContent='♥ '.repeat(lives).trim();$('gamePortrait').src=portraitMap[role];$('charName').textContent=d.person;$('chapterTitle').textContent=index<15?'The first clues':index<35?'Conflicting accounts':index<55?'The pressure builds':index<75?'The hidden connection':'The final hearing';$('beatText').textContent=q.beat;$('prompt').textContent=q.prompt;$('feedback').style.display='none';$('continueBtn').style.display='none';$('answers').innerHTML='';q.options.forEach((o,i)=>{const b=document.createElement('button');b.className='answer';b.textContent=String.fromCharCode(65+i)+'. '+o;b.onclick=()=>choose(i);$('answers').appendChild(b)})}
-function choose(i){if(answered)return;answered=true;const q=CRIME_STORY.questions[index],correct=i===q.correct;document.querySelectorAll('.answer').forEach((b,j)=>{b.disabled=true;if(j===q.correct)b.style.borderColor='#55c98b';if(j===i&&!correct)b.style.borderColor='#f05a69'});const f=$('feedback');f.style.display='block';if(correct){score++;f.className='feedback';f.textContent='GOOD DECISION. '+q.explain}else{lives--;f.className='feedback bad';f.textContent='A costly mistake. '+q.explain+' You have '+lives+' chance(s) left.'}$('lifeCount').textContent='♥ '.repeat(lives).trim()||'0 chances';$('continueBtn').style.display='inline-block';$('continueBtn').textContent=lives<=0?'See game over →':index===81?'Reveal the ending →':'Continue →'}
-function nextQuestion(){if(lives<=0){finish(false);return}if(index===81){finish(true);return}index++;renderQuestion()}
-function finish(passed){show('ending');$('endingStamp').textContent=passed?'CASE CLOSED':'CASE FAILED';$('endingTitle').textContent=passed?(score>=70?'YOU UNCOVERED THE TRUTH':'YOU SURVIVED THE CASE'):'GAME OVER';$('endingTitle').style.color=passed?'#6bd59b':'#ff6674';$('endingText').textContent=passed?'You reached the final decision. The mystery of Alexander Cole is now before the city. Your choices shaped how the truth came out.':'Your chances ran out before the case could be completed. In Crime City, one careless decision can change everything.';$('endingStats').textContent='Character: '+CRIME_STORY.roles[role].name+' · Decisions reached: '+(index+1)+' / 82 · Sound decisions: '+score}
-function quitGame(){role=null;resetGame()}
-function resetGame(){role=null;index=0;lives=3;score=0;show('welcome')}
-window.addEventListener('pagehide',()=>{role=null;index=0;lives=3;score=0});
-</script></body></html>
+
+<section id="home" class="view">
+  <h2>What do you want to do?</h2>
+  <a class="card" href="#learn"><h3>Learn to trade</h3><p>Short lessons with a checklist so you can see your progress.</p></a>
+  <a class="card" href="#account"><h3>Account management</h3><p>How it works and what to check before you agree to anything.</p></a>
+  <a class="card" href="#contact"><h3>Talk to us</h3><p>Ask a question on Telegram.</p></a>
+  <div class="notice">Simplicity is for education. Trading forex can lose you money, and nothing here is financial advice or a promise of returns.</div>
+</section>
+
+<section id="learn" class="view">
+  <h2>Lessons</h2>
+  <a class="card" href="#lesson"><span class="tag ok">Available</span><h3>Trend following</h3><p>The 4H, 1H and 15M framework.</p></a>
+  <div class="card off"><span class="tag">Coming soon</span><h3>CRT</h3><p>This lesson isn’t ready yet.</p></div>
+</section>
+
+<section id="lesson" class="view">
+  <button class="back" onclick="location.hash='learn'">← Back to lessons</button>
+  <h2>Trend following: 4H, 1H, 15M</h2>
+  <p>You look at three timeframes, and each one answers a different question.</p>
+  <div class="rule"><b>4H sets the direction</b>1H finds the location. 15M times the entry.</div>
+  <h3>Step 1: Read the 4H trend</h3>
+  <p>Zoom out to the 4-hour chart. The swing highs and swing lows show who is in control.</p>
+  <div class="rule"><b>Uptrend: higher highs (HH) and higher lows (HL)</b>Look for buys only.</div>
+  <div class="rule"><b>Downtrend: lower highs (LH) and lower lows (LL)</b>Look for sells only.</div>
+  <div class="rule"><b>Sideways or messy</b>No trade. Waiting is a decision too.</div>
+  <svg viewBox="0 0 240 100" role="img" aria-label="Uptrend with higher highs and higher lows" style="width:100%;max-width:360px;color:var(--accent);margin:0 0 22px">
+    <polyline points="10,88 40,52 62,68 100,30 122,48 172,10" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <g fill="var(--ink)" font-size="10" font-weight="700" text-anchor="middle"><text x="62" y="84">HL</text><text x="122" y="64">HL</text><text x="100" y="22">HH</text><text x="172" y="4">HH</text></g>
+  </svg>
+  <h3>Step 2: Find your location on 1H</h3>
+  <p>Don’t enter in the middle of nowhere. On the 1-hour chart, mark the zones where price turned before, such as old swing highs and lows.</p>
+  <p>In an uptrend, wait for price to pull back down into one of those zones. In a downtrend, wait for price to rally up into one. If price is far from every zone, you wait.</p>
+  <h3>Step 3: Time the entry on 15M</h3>
+  <p>When price reaches your zone, drop to the 15-minute chart and wait for the trend to start again. For a buy, that means a 15M higher low, then a break above the latest small high. That break is your trigger.</p>
+  <p>No trigger, no trade. Price touching your zone is not enough.</p>
+  <h3>Step 4: Place your stop and size the trade</h3>
+  <p>Put your stop just beyond the point that proves you wrong. For a buy, that is below the 15M low. Then work out your position size from how much you are willing to lose, not from how much you hope to make.</p>
+  <p>Many traders risk 1% or less of the account on one trade, and look for a target at least 1.5 to 2 times the risk.</p>
+  <h3>A worked example</h3>
+  <p>4H shows higher highs and higher lows, so you only look for buys. On 1H, price pulls back to a previous swing low. On 15M, it makes a higher low and breaks the last small high. You buy there, with your stop under the 15M low.</p>
+  <h3>Common mistakes</h3>
+  <div class="rule"><b>Trading against the 4H trend</b>It is the hardest way to trade.</div>
+  <div class="rule"><b>Skipping the 15M trigger</b>Entering early is how most pullback trades fail.</div>
+  <div class="rule"><b>Moving the stop further away</b>That turns a small loss into a big one.</div>
+  <div class="rule"><b>Risking too much, or trading too often</b>Fewer, cleaner setups beat constant trading.</div>
+  <h3>Your checklist</h3>
+  <div class="bar"><i id="bar"></i></div>
+  <label class="step"><input type="checkbox" data-k="4h"><span><b>Read the 4H trend</b><small>Uptrend: higher highs and higher lows, so look for buys only. Downtrend: lower highs and lower lows, so look for sells only. No clear pattern: skip it.</small></span></label>
+  <label class="step"><input type="checkbox" data-k="1h"><span><b>Find your location on 1H</b><small>Wait for price to pull back to a level that matters, such as a previous swing high or low, instead of chasing the move.</small></span></label>
+  <label class="step"><input type="checkbox" data-k="15m"><span><b>Look for an entry on 15M</b><small>At your level, wait for 15M to turn back in the 4H direction before you act.</small></span></label>
+  <label class="step"><input type="checkbox" data-k="risk"><span><b>Set your risk first</b><small>Decide where you’re wrong (your stop) and how much you can afford to lose before you enter. Keep it small.</small></span></label>
+  <div class="notice">Practice on a demo account before using real money. Even a good setup can lose.</div>
+</section>
+
+<section id="account" class="view">
+  <h2>Account management</h2>
+  <p>With account management, a manager places trades in your own brokerage account for you. The account and the money stay in your name.</p>
+  <p>It carries the same risk as trading yourself, and the manager’s fees come on top. No one can promise weekly profits, and past results don’t predict the future.</p>
+  <h3>Choose your account</h3>
+  <fieldset><legend>Cent account</legend>
+    <label class="opt"><input type="radio" name="acct" value="Cent account, 500 USC">500 USC</label>
+    <label class="opt"><input type="radio" name="acct" value="Cent account, 1000 USC">1000 USC</label>
+    <label class="opt"><input type="radio" name="acct" value="Cent account, 5000 USC">5000 USC</label>
+  </fieldset>
+  <fieldset><legend>Dollar account</legend>
+    <label class="opt"><input type="radio" name="acct" value="Dollar account, $100">$100</label>
+    <label class="opt"><input type="radio" name="acct" value="Dollar account, $500">$500</label>
+    <label class="opt"><input type="radio" name="acct" value="Dollar account, $1000">$1000</label>
+  </fieldset>
+  <p id="pickmsg" style="color:var(--muted)">Select an account to apply.</p>
+  <p><button class="btn" id="apply" disabled>Submit application</button></p>
+  <h3>Check these first</h3>
+  <div class="rule"><b>Your money stays with a regulated broker</b>You should be able to see the account and withdraw at any time.</div>
+  <div class="rule"><b>Never send money to a person</b>Deposits go to the broker, not to a personal account or wallet.</div>
+  <div class="rule"><b>Ask for proof</b>Ask for a verified track record, the fees, and the worst loss the manager has had.</div>
+  <div class="notice">Only use money you can afford to lose.</div>
+  <a class="btn ghost" href="#contact">Ask a question first</a>
+</section>
+
+<section id="contact" class="view">
+  <h2>Customer care</h2>
+  <p>Message us on Telegram and we’ll reply there.</p>
+  <p><a class="btn" id="tg" href="https://t.me/Simplicityaccountmanagements" target="_blank" rel="noopener">Open Telegram</a></p>
+  <p id="wa-wrap" hidden><a class="btn ghost" id="wa" href="#" target="_blank" rel="noopener">Join the WhatsApp group</a></p>
+  <p style="color:var(--muted);font-size:15px">@Simplicityaccountmanagements</p>
+</section>
+
+</main>
+
+<nav id="nav" aria-label="Main">
+  <a class="tab" href="#home" data-t="home">Home</a>
+  <a class="tab" href="#learn" data-t="learn">Learn</a>
+  <a class="tab" href="#account" data-t="account">Accounts</a>
+  <a class="tab" href="#contact" data-t="contact">Contact</a>
+</nav>
+
+<script>
+// Paste your WhatsApp group link between the quotes to show the button.
+var WHATSAPP = "https://chat.whatsapp.com/JLecFaPZP5V6HKoomZTClV?s=cl&p=a&iam=2";
+var views = ["welcome","home","learn","lesson","account","contact"];
+function show(){
+  var h = (location.hash||"").slice(1);
+  if(views.indexOf(h) < 0) h = "welcome";
+  views.forEach(function(v){document.getElementById(v).classList.toggle("on", v===h)});
+  document.getElementById("nav").classList.toggle("on", h!=="welcome");
+  var t = h==="lesson" ? "learn" : h;
+  document.querySelectorAll(".tab").forEach(function(a){
+    if(a.dataset.t===t) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
+  });
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange", show);
+show();
+
+if(WHATSAPP){var w=document.getElementById("wa");w.href=WHATSAPP;document.getElementById("wa-wrap").hidden=false}
+
+var boxes = document.querySelectorAll("#lesson input[type=checkbox]");
+var saved = {};
+try{saved = JSON.parse(localStorage.getItem("simplicity-progress")||"{}")}catch(e){}
+function update(){
+  var n = 0; boxes.forEach(function(b){if(b.checked) n++});
+  document.getElementById("bar").style.width = (n/boxes.length*100)+"%";
+}
+boxes.forEach(function(b){
+  b.checked = !!saved[b.dataset.k];
+  b.addEventListener("change", function(){
+    saved[b.dataset.k] = b.checked;
+    try{localStorage.setItem("simplicity-progress", JSON.stringify(saved))}catch(e){}
+    update();
+  });
+});
+update();
+
+var ap = document.getElementById("apply"), pm = document.getElementById("pickmsg");
+document.querySelectorAll("input[name=acct]").forEach(function(r){
+  r.addEventListener("change", function(){
+    ap.disabled = false;
+    pm.textContent = "Selected: " + this.value + ". Tap Submit, then tell the group which account you chose.";
+  });
+});
+ap.addEventListener("click", function(){ if(WHATSAPP) window.open(WHATSAPP, "_blank", "noopener"); });
+</script>
+</body>
+</html>
